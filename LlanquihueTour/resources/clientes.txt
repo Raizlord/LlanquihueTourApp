@@ -1,0 +1,3 @@
+1;Camila Rojas;12345678-5;Av. Costanera;120;Puerto Montt;Centro;987654321;camila.rojas@gmail.com;250;true
+2;Diego Soto;18546732-9;Calle Los Lagos;450;Llanquihue;Centro;956789123;diego.soto@gmail.com;100;false
+3;Valentina Perez;20456789-3;Pasaje El Bosque;78;Frutillar;Centro;934567890;valentina.perez@gmail.com;320;true

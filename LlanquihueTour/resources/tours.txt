@@ -1,0 +1,5 @@
+RutaGastronomica;1;Sabores de Llanquihue;Recorrido gastronomico por productos locales;45000;4;15;Comida Chilena;Restaurant Colonial
+PaseoLacustre;2;Navegando el Lago Llanquihue;Paseo en barco con vista al volcan Osorno;60000;3;20;Lago Llanquihue;Catamaran Aurora
+Excursion;3;Sendero del Volcan Osorno;Caminata guiada por paisajes naturales;75000;6;10;Volcan Osorno;Media
+RutaGastronomica;4;Ruta de la Cerveza Artesanal;Visita a cervecerias locales;50000;5;12;Cerveza Artesanal;Cerveceria Austral
+PaseoLacustre;5;Atardecer en el Lago;Experiencia al atardecer sobre el lago;65000;2;8;Lago Todos los Santos;Lancha Patagonia
