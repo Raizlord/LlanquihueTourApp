@@ -215,7 +215,7 @@ La clase LectorArchivos se encarga de:
 
 ---
 
-Requisitos
+## Requisitos
 
 Para ejecutar el proyecto se necesita:
 
@@ -224,7 +224,7 @@ IntelliJ IDEA u otro IDE compatible con Java.
 
 ---
 
-Ejecución del proyecto
+## Ejecución del proyecto
 Clonar el repositorio:
 git clone https://github.com/Raizlord/LlanquihueTourApp.git
 Abrir el proyecto en IntelliJ IDEA.
@@ -236,7 +236,7 @@ El sistema cargará los archivos de prueba y mostrará la información registrad
 
 ---
 
--Tecnologías utilizadas
+## Tecnologías utilizadas
 -Java.
 -Programación Orientada a Objetos.
 -ArrayList.
