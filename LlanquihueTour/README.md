@@ -16,37 +16,39 @@ Este prototipo busca entregar una base modular y reutilizable para futuras versi
 
 El proyecto se encuentra organizado mediante paquetes según la responsabilidad de cada componente:
 
+```text
 src
 │
 ├── app
-│ └── Main.java
+│   └── Main.java
 │
 ├── model
-│ ├── Persona.java
-│ ├── Cliente.java
-│ ├── Proveedor.java
-│ ├── GuiaTuristico.java
-│ ├── Direccion.java
-│ ├── Rut.java
-│ ├── Tour.java
-│ ├── RutaGastronomica.java
-│ ├── PaseoLacustre.java
-│ ├── Excursion.java
-│ └── Reserva.java
+│   ├── Persona.java
+│   ├── Cliente.java
+│   ├── Proveedor.java
+│   ├── GuiaTuristico.java
+│   ├── Direccion.java
+│   ├── Rut.java
+│   ├── Tour.java
+│   ├── RutaGastronomica.java
+│   ├── PaseoLacustre.java
+│   ├── Excursion.java
+│   └── Reserva.java
 │
 ├── data
-│ ├── GestorPersonas.java
-│ ├── GestorTours.java
-│ └── GestorReservas.java
+│   ├── GestorPersonas.java
+│   ├── GestorTours.java
+│   └── GestorReservas.java
 │
 ├── utils
-│ └── LectorArchivos.java
+│   └── LectorArchivos.java
 │
 ├── interfaces
-│ └── Registrable.java
+│   └── Registrable.java
 │
 └── exceptions
-└── RutInvalidoException.java
+    └── RutInvalidoException.java
+```
 
 # Clases principales
 
@@ -248,5 +250,5 @@ El sistema cargará los archivos de prueba y mostrará la información registrad
 
 Tomás Guzmán Vilches
 
-**Actividad Semana 9: Evaluación final transversal – Programación Orientada a Objetos.**
+** Semana 9: Evaluación final transversal – Programación Orientada a Objetos.**
 
